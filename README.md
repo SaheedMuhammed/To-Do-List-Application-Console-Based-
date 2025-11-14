@@ -67,16 +67,8 @@ python todo.py
 
 ---
 
-## 📤 GitHub Submission Instructions
 
-* Create a new repository
-* Add the files:
 
-  * `todo.py`
-  * `tasks.txt` (optional - it will auto-create)
-  * `README.md`
-* Commit & push
-* Submit your GitHub link using the given form
 
 ---
 
